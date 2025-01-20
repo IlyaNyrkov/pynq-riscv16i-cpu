@@ -32,6 +32,9 @@ module tb_ALU;
         // Test Zero flag
         SrcA = 16'h0000; SrcB = 16'h0000; ALUControl = 2'b00;
         #10;
+        // Test SHIFT
+        SrcA = 16'h0003; SrcB = 16'h0000; ALUControl = 2'b11;
+        #10;
         $finish;
     end
 

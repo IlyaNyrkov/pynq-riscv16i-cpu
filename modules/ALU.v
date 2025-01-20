@@ -1,4 +1,4 @@
-// ALU for arithmetic ( ADD ,  SUBI ,  NAND )
+// ALU for arithmetic ( ADD ,  SUBI ,  NAND ,  SHIFT )
 // Inputs: SrcB (15:0), SrcA (15:0), ALUControl (1:0)
 // Outputs: ALUResult (15:0), Zero (1)
 
@@ -15,6 +15,7 @@ module ALU (
             2'b00: ALUResult = SrcA + SrcB; // ADD
             2'b01: ALUResult = SrcA - SrcB; // SUBI
             2'b10: ALUResult = ~(SrcA & SrcB); // NAND
+            2'b11: ALUResult = SrcA << 6; // SHIFT
             default: ALUResult = 16'b0;
         endcase
     end
