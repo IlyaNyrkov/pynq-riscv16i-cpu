@@ -1,6 +1,18 @@
 # risk-v 16i project
 
+```
+cd modules
+```
 
+build testbench
+```bash
+iverilog -o control_unit_tb control_unit_tb.v
+```
+
+run testbench
+```bash
+vvp control_unit_tb
+```
 
 ## Getting started
 
