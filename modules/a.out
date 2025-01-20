@@ -7,7 +7,7 @@
 :vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
 :vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
 :vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
-S_0x6440023cadf0 .scope module, "control_unit" "control_unit" 2 2;
+S_0x62072db01df0 .scope module, "control_unit" "control_unit" 2 2;
  .timescale -9 -12;
     .port_info 0 /INPUT 3 "opcode";
     .port_info 1 /INPUT 1 "zero";
@@ -18,22 +18,22 @@ S_0x6440023cadf0 .scope module, "control_unit" "control_unit" 2 2;
     .port_info 6 /OUTPUT 1 "ALUSrc";
     .port_info 7 /OUTPUT 1 "ImmSrc";
     .port_info 8 /OUTPUT 1 "RegWrite";
-v0x6440023ccba0_0 .var "ALUControl", 1 0;
-v0x644002416ca0_0 .var "ALUSrc", 0 0;
-v0x644002416d60_0 .var "ImmSrc", 0 0;
-v0x644002416e00_0 .var "MemWrite", 15 0;
-v0x644002416ee0_0 .var "PCSrc", 0 0;
-v0x644002416ff0_0 .var "RegWrite", 0 0;
-v0x6440024170b0_0 .var "ResultSrc", 0 0;
-o0x73326627c168 .functor BUFZ 3, C4<zzz>; HiZ drive
-v0x644002417170_0 .net "opcode", 2 0, o0x73326627c168;  0 drivers
-o0x73326627c198 .functor BUFZ 1, C4<z>; HiZ drive
-v0x644002417250_0 .net "zero", 0 0, o0x73326627c198;  0 drivers
-E_0x644002403d20 .event edge, v0x644002417170_0;
-    .scope S_0x6440023cadf0;
+v0x62072db03ba0_0 .var "ALUControl", 1 0;
+v0x62072db4edc0_0 .var "ALUSrc", 0 0;
+v0x62072db4ee80_0 .var "ImmSrc", 0 0;
+v0x62072db4ef20_0 .var "MemWrite", 15 0;
+v0x62072db4f000_0 .var "PCSrc", 0 0;
+v0x62072db4f110_0 .var "RegWrite", 0 0;
+v0x62072db4f1d0_0 .var "ResultSrc", 0 0;
+o0x7184b0257168 .functor BUFZ 3, C4<zzz>; HiZ drive
+v0x62072db4f290_0 .net "opcode", 2 0, o0x7184b0257168;  0 drivers
+o0x7184b0257198 .functor BUFZ 1, C4<z>; HiZ drive
+v0x62072db4f370_0 .net "zero", 0 0, o0x7184b0257198;  0 drivers
+E_0x62072db3ad90 .event edge, v0x62072db4f290_0;
+    .scope S_0x62072db01df0;
 T_0 ;
-    %wait E_0x644002403d20;
-    %load/vec4 v0x644002417170_0;
+    %wait E_0x62072db3ad90;
+    %load/vec4 v0x62072db4f290_0;
     %dup/vec4;
     %pushi/vec4 0, 0, 3;
     %cmp/u;
@@ -67,21 +67,33 @@ T_0 ;
     %cmp/u;
     %jmp/1 T_0.7, 6;
     %pushi/vec4 0, 0, 1;
-    %store/vec4 v0x644002416ee0_0, 0, 1;
+    %store/vec4 v0x62072db4f000_0, 0, 1;
     %pushi/vec4 0, 0, 1;
-    %store/vec4 v0x6440024170b0_0, 0, 1;
+    %store/vec4 v0x62072db4f1d0_0, 0, 1;
     %pushi/vec4 0, 0, 16;
-    %store/vec4 v0x644002416e00_0, 0, 16;
+    %store/vec4 v0x62072db4ef20_0, 0, 16;
     %pushi/vec4 0, 0, 2;
-    %store/vec4 v0x6440023ccba0_0, 0, 2;
+    %store/vec4 v0x62072db03ba0_0, 0, 2;
     %pushi/vec4 0, 0, 1;
-    %store/vec4 v0x644002416ca0_0, 0, 1;
+    %store/vec4 v0x62072db4edc0_0, 0, 1;
     %pushi/vec4 0, 0, 1;
-    %store/vec4 v0x644002416d60_0, 0, 1;
+    %store/vec4 v0x62072db4ee80_0, 0, 1;
     %pushi/vec4 0, 0, 1;
-    %store/vec4 v0x644002416ff0_0, 0, 1;
+    %store/vec4 v0x62072db4f110_0, 0, 1;
     %jmp T_0.9;
 T_0.0 ;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x62072db4f000_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x62072db4f1d0_0, 0, 1;
+    %pushi/vec4 0, 0, 16;
+    %store/vec4 v0x62072db4ef20_0, 0, 16;
+    %pushi/vec4 0, 0, 2;
+    %store/vec4 v0x62072db03ba0_0, 0, 2;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x62072db4edc0_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x62072db4f110_0, 0, 1;
     %jmp T_0.9;
 T_0.1 ;
     %jmp T_0.9;
@@ -105,4 +117,4 @@ T_0.9 ;
 :file_names 3;
     "N/A";
     "<interactive>";
-    "control_unit.v";
+    "/home/ilya/git-repos/risk-v-16i-project/modules/control_unit.v";

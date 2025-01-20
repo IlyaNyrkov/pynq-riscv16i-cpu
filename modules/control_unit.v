@@ -15,9 +15,14 @@ module control_unit (
 always @(*)
 begin
     case(opcode)
-    3'b000:
+    3'b000: // ADD: (rA = rB + rC)
         begin
-            // ADD
+            PCSrc = 0;
+            ResultSrc = 0;
+            MemWrite = 15'b000000000000000;
+            ALUControl = 2'b00;
+            ALUSrc = 0;
+            RegWrite = 1;
         end
     3'b001:
         begin
