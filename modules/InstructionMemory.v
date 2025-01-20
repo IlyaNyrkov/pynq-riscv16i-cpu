@@ -1,6 +1,6 @@
 module InstructionMemory(
     input [15:0] pc,
-    output reg [15:0] instruction,
+    output reg [15:0] instruction
 );
 
     parameter DEPTH = 32;
