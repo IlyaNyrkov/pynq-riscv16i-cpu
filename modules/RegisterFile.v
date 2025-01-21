@@ -23,4 +23,4 @@ module RegisterFile (
             registers[a3] <= wd3; 
         end
     end
-endmodulez
+endmodule

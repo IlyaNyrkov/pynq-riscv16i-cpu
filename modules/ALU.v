@@ -14,8 +14,8 @@ module ALU (
         case (ALUControl)
             2'b00: ALUResult = SrcA + SrcB; // ADD
             2'b01: ALUResult = SrcA - SrcB; // SUBI
-            2'b10: ALUResult = ~(SrcA & SrcB); // NAND
-            2'b11: ALUResult = SrcA << 6; // SHIFT
+            2'b10: ALUResult = SrcA << 6; // SHIFT
+            2'b11: ALUResult = ~(SrcA & SrcB); // NAND 
             default: ALUResult = 16'b0;
         endcase
     end

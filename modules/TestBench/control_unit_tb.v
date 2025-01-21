@@ -1,5 +1,5 @@
-`timescale 1ns/1ps
-`include "control_unit.v"
+`timescale 1ns / 1ps
+`include "../control_unit.v"
 
 module tb_control_unit;
     reg [2:0] opcode;        // 3-bit opcode input

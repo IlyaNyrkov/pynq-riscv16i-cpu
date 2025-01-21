@@ -27,14 +27,7 @@ module DataMemory(
 
   always @(*)
   begin
-    if (mem_read)
-    begin
-      read_data = memory[address[$clog2(DEPTH)-1:0]];
-    end
-    else
-    begin
-      read_data = 16'd0;
-    end
+    read_data = memory[address[$clog2(DEPTH)-1:0]];
   end
 
 endmodule
