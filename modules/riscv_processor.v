@@ -5,6 +5,9 @@
 `include "DataMemory.v"
 `include "InstructionMemory.v"
 `include "RegisterFile.v"
+`include "ProgramCounter.v"
+`include "ALU_PCIncrement.v"
+`include "ALU_BranchTarget.v"
 
 module riscv_processor (
     // input signals
@@ -13,9 +16,11 @@ module riscv_processor (
 
 // === List inputs and outputs ===
 
+// program_counter
+wire [15:0] PCNext, PC, PCPlus2, PCTarget;
+
 // control_unit
 wire PCSrc, ResultSrc, MemWrite, ALUSrc, ImmSrc, RegWrite;
-wire [1:0] opcode;
 
 // ALU
 wire [15:0] SrcA, SrcB, ALUResult;
@@ -32,33 +37,46 @@ wire [15:0] read_data;
 wire [15:0] instruction;
 
 // RegisterFile
-wire we3;
 wire [2:0] a1, a2, a3;
 wire [15:0] wd3, rd1, rd2;
 
-
-
 // === ConnectModules ===
+ProgramCounter pc (
+    .clk(clk),
+    .reset(reset),
+    .PCNext(PCNext),
+    .PC(PC)
+);
+
 control_unit cu (
     .opcode(instruction[15:13]),
     .Zero(Zero),
-    .ResultSrc(ResultSrc)
+    .PCSrc(PCSrc),
+    .ResultSrc(ResultSrc),
+    .MemWrite(MemWrite),
+    .ALUControl(ALUControl),
+    .ALUSrc(ALUSrc),
+    .ImmSrc(ImmSrc),
+    .RegWrite(RegWrite)
 );
 
 RegisterFile rf (
     .clk(clk),
-    .we3(we3),
+    .we3(RegWrite),
+    .a1(instruction[9:7]),
+    .a2(instruction[2:0]),
+    .a3(instruction[12:10]), // there was 2:0, it it is mistake, was replaced
     .wd3(wd3),
-    .a1(instruction[12:10]),
-    .a2(instruction[9:7]),
-    .a3(instruction[2:0])
+    .rd1(rd1),
+    .rd2(rd2)
 );
 
 ALU alu (
-    .SrcA(SrcA),
+    .SrcA(rd1),
     .SrcB(SrcB),
-    .ALUControl(opcode),
-    .ALUResult(ALUResult)
+    .ALUControl(ALUControl),
+    .ALUResult(ALUResult),
+    .Zero(Zero)
 );
 
 Extend ext (
@@ -76,16 +94,31 @@ DataMemory dm (
 );
 
 InstructionMemory im (
+    .pc(PC),
     .instruction(instruction)
 );
 
 // Mux_ALUSourceB
-assign SrcA = rd1;
 assign SrcB = (ALUSrc) ? ImmExt : rd2;
 
 // Mux_ResultSource
 assign wd3 = (ResultSrc) ? read_data : ALUResult; 
 
-// 
+// PC update logic
+
+ALU_PCIncrement alu_pc_inc (
+    .PC(PC),
+    .PCPlus2(PCPlus2)
+);
+
+ALU_BranchTarget alu_branch_tgt (
+    .PC(PC),
+    .ImmExt(ImmExt),
+    .PCTarget(PCTarget)
+);
+
+// Mux_PCSource
+assign PCNext = (PCSrc) ? PCTarget : PCPlus2;
+
 
 endmodule

@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-`include "../riscv_processor.v"
+`include "riscv_processor.v"
 
 module tb_riscv_processor;
     reg clk, reset;
@@ -16,8 +16,8 @@ module tb_riscv_processor;
 
     initial begin
         // Load Fibonacci Program into Instruction Memory
-        $readmemb("fibonacci.mem", uut.IM.memory);
-
+        $readmemb("fibonacci.code", uut.im.memory);
+        $dumpfile("waveform2.vcd");
         // Initialize clock and reset
         clk = 0;
         reset = 1;
@@ -37,14 +37,12 @@ module tb_riscv_processor;
             #10;  // Wait for clock cycle
 
             // Print state of registers and memory (Tracking Fibonacci Calculation)
-            $display("%5t | %h | %h | %h | %h | %h | %h | %h | Mem[1] = %h", 
-                $time, uut.PC, uut.IM.memory[uut.PC[4:1]], 
-                uut.RF.regfile[1], uut.RF.regfile[2], uut.RF.regfile[3], uut.RF.regfile[4], uut.RF.regfile[5], uut.DM.memory[1]);
+           
         end
 
         // Print final result
         $display("======================================================");
-        $display(" Fibonacci(%d) = %d ", uut.RF.regfile[1], uut.DM.memory[1]);
+        $display(" Fibonacci(%d) = %d ", uut.rf.registers[1], uut.dm.memory[1]);
         $display("======================================================");
 
         // End simulation

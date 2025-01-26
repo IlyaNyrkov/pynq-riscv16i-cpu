@@ -12,4 +12,3 @@ module Extend (
     assign ImmExt = (ImmSrc) ? {6'b0, ImmVal[9:0]} : {{9{ImmVal[6]}}, ImmVal[6:0]};
 
 endmodule
-

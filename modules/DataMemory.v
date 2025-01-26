@@ -3,7 +3,6 @@ module DataMemory(
     input [15:0] address,
     input [15:0] write_data,
     input mem_write_en,
-    input mem_read,
     output reg [15:0] read_data
   );
 

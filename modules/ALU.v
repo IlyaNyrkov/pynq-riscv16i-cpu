@@ -11,13 +11,19 @@ module ALU (
 );
 
     always @(*) begin
+
+
         case (ALUControl)
             2'b00: ALUResult = SrcA + SrcB; // ADD
             2'b01: ALUResult = SrcA - SrcB; // SUBI
-            2'b10: ALUResult = SrcA << 6; // SHIFT
+            2'b10: ALUResult = SrcB << 6; // SHIFT
             2'b11: ALUResult = ~(SrcA & SrcB); // NAND 
             default: ALUResult = 16'b0;
         endcase
+
+        $display("Time=%0t | ALU SrcA=%h | SrcB=%h | ALUResult=%h", 
+        $time, SrcA, SrcB, ALUResult);
+
     end
 
     assign Zero = (ALUResult == 16'b0);

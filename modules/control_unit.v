@@ -58,7 +58,7 @@ begin
             PCSrc = (Zero == 1);
         end
     3'b100:
-        begin  // JALR rA = current_pc, current_pc = rB
+        begin  // JALR rA = current_pc, next_pc = rB
             PCSrc = 1;
             ResultSrc = 1;
             MemWrite = 0;
@@ -72,7 +72,7 @@ begin
             PCSrc = 0;
             ResultSrc = 0;
             MemWrite = 0;
-            ALUControl = 2'b11;
+            ALUControl = 2'b10;
             ALUSrc = 1;
             ImmSrc =  1;
             RegWrite = 1;
