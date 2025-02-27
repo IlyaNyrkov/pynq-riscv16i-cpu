@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Feb 27 01:29:41 2025
+# Process ID         : 727008
+# Current directory  : /home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/ip_repo/riscv_processor_axi_wrapper/riscv_processor_axi_wrapper.runs/synth_1
+# Command line       : vivado -log riscv_processor_axi_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source riscv_processor_axi_wrapper.tcl
+# Log file           : /home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/ip_repo/riscv_processor_axi_wrapper/riscv_processor_axi_wrapper.runs/synth_1/riscv_processor_axi_wrapper.vds
+# Journal file       : /home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/ip_repo/riscv_processor_axi_wrapper/riscv_processor_axi_wrapper.runs/synth_1/vivado.jou
+# Running On         : ilya-ThinkPad-X1-Carbon-Gen-10
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency      : 506.784 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16454 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18601 MB
+# Available Virtual  : 6974 MB
+#-----------------------------------------------------------
+source riscv_processor_axi_wrapper.tcl -notrace

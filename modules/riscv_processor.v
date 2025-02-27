@@ -8,10 +8,11 @@
 `include "ProgramCounter.v"
 `include "ALU_PCIncrement.v"
 `include "ALU_BranchTarget.v"
+`include "Mux_ALUSourceB.v"
 
 module riscv_processor (
     // input signals
-    input logic clk, reset
+    input wire clk, reset
 );
 
 // === List inputs and outputs ===
@@ -20,11 +21,11 @@ module riscv_processor (
 wire [15:0] PCNext, PC, PCPlus2, PCTarget;
 
 // control_unit
-wire PCSrc, ResultSrc, MemWrite, ALUSrc, ImmSrc, RegWrite;
+wire PCSrc, ResultSrc, MemWrite, ImmSrc, RegWrite;
 
 // ALU
 wire [15:0] SrcA, SrcB, ALUResult;
-wire [1:0] ALUControl;
+wire [1:0] ALUControl, ALUSrc;
 wire Zero;
 
 // Extend
@@ -38,7 +39,7 @@ wire [15:0] instruction;
 
 // RegisterFile
 wire [2:0] a1, a2, a3;
-wire [15:0] wd3, rd1, rd2;
+wire [15:0] wd3, rd1, rd2, rd3;
 
 // === ConnectModules ===
 ProgramCounter pc (
@@ -68,7 +69,8 @@ RegisterFile rf (
     .a3(instruction[12:10]), // there was 2:0, it it is mistake, was replaced
     .wd3(wd3),
     .rd1(rd1),
-    .rd2(rd2)
+    .rd2(rd2),
+    .rd3(rd3)
 );
 
 ALU alu (
@@ -88,7 +90,7 @@ Extend ext (
 DataMemory dm (
     .clk(clk),
     .address(ALUResult),
-    .write_data(rd2),
+    .write_data(rd3),
     .mem_write_en(MemWrite),
     .read_data(read_data)
 );
@@ -99,7 +101,13 @@ InstructionMemory im (
 );
 
 // Mux_ALUSourceB
-assign SrcB = (ALUSrc) ? ImmExt : rd2;
+Mux_ALUSourceB mux_alu_srcb (
+    .rd2(rd2), 
+    .rd3(rd3), 
+    .ImmExt(ImmExt), 
+    .SrcB_Sel(ALUSrc),
+    .SrcB(SrcB)
+);
 
 // Mux_ResultSource
 assign wd3 = (ResultSrc) ? read_data : ALUResult; 

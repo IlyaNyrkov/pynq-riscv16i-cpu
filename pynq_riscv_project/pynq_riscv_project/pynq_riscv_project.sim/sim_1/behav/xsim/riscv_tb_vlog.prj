@@ -1,0 +1,9 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/ec67/hdl" --include "../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/86fe/hdl" --include "../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/f0b6/hdl/verilog" --include "../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/0127/hdl/verilog" --include "../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/b508/src" --include "/tools/Xilinx/Vivado/2024.2/data/xilinx_vip/include" \
+"../../../../pynq_riscv_project.srcs/sim_1/new/riscv_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

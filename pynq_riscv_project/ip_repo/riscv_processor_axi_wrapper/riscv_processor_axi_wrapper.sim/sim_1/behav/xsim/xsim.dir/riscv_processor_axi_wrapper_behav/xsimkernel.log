@@ -1,0 +1,7 @@
+Running: xsim.dir/riscv_processor_axi_wrapper_behav/xsimk -simmode gui -wdb riscv_processor_axi_wrapper_behav.wdb -simrunnum 0 -socket 58861
+Design successfully loaded
+Design Loading Memory Usage: 182996 KB (Peak: 183052 KB)
+Design Loading CPU Usage: 780 ms
+Simulation completed
+Simulation Memory Usage: 268832 KB (Peak: 322264 KB)
+Simulation CPU Usage: 840 ms

@@ -21,9 +21,6 @@ module ALU (
             default: ALUResult = 16'b0;
         endcase
 
-        $display("Time=%0t | ALU SrcA=%h | SrcB=%h | ALUResult=%h", 
-        $time, SrcA, SrcB, ALUResult);
-
     end
 
     assign Zero = (ALUResult == 16'b0);

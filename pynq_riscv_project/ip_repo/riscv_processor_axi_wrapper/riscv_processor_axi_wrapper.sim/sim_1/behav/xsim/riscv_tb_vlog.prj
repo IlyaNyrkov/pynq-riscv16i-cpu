@@ -1,0 +1,18 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../../../modules_fpga_version/ALU.v" \
+"../../../../../../../modules_fpga_version/ALU_BranchTarget.v" \
+"../../../../../../../modules_fpga_version/ALU_PCIncrement.v" \
+"../../../../../../../modules_fpga_version/Extend.v" \
+"../../../../../../../modules_fpga_version/Mux_ALUSourceB.v" \
+"../../../../../../../modules_fpga_version/ProgramCounter.v" \
+"../../../../../../../modules_fpga_version/RegisterFile.v" \
+"../../../../../../../modules_fpga_version/control_unit.v" \
+"../../../../../../../modules_fpga_version/riscv_processor_fpga.v" \
+"../../../../riscv_processor_axi_wrapper.srcs/sim_1/new/riscv_tb3.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -4,5 +4,5 @@ module ALU_BranchTarget (
     output wire [15:0] PCTarget // Branch target address
 );
 
-    assign PCTarget = PC + ImmExt; // Calculate branch target
+    assign PCTarget = PC + 2 + ImmExt; // Calculate branch target
 endmodule

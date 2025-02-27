@@ -1,0 +1,10 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/ip_repo/riscv_processor_axi_wrapper/riscv_processor_axi_wrapper.sim/sim_1/synth/func/xsim/riscv_processor_axi_wrapper_func_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-311] analyzing module ALU_BranchTarget
+INFO: [VRFC 10-311] analyzing module ProgramCounter
+INFO: [VRFC 10-311] analyzing module RegisterFile
+INFO: [VRFC 10-311] analyzing module axi_full_interface_1kb_v4
+INFO: [VRFC 10-311] analyzing module axi_full_interface_1kb_v4_slave_full_v1_0_S00_AXI
+INFO: [VRFC 10-311] analyzing module riscv_processor
+INFO: [VRFC 10-311] analyzing module riscv_processor_axi_wrapper
+INFO: [VRFC 10-311] analyzing module glbl

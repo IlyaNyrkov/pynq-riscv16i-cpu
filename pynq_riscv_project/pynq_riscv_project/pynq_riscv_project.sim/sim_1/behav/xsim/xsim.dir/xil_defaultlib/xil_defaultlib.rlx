@@ -1,0 +1,6 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:55
+/home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/pynq_riscv_project/pynq_riscv_project.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,axi_vip_v1_1_19;processing_system7_vip_v1_0_21;smartconnect_v1_0;xilinx_vip,,,,,,
+/home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/pynq_riscv_project/pynq_riscv_project.srcs/sim_1/new/riscv_tb.v,1738853462,verilog,,,,riscv_tb,,axi_vip_v1_1_19;processing_system7_vip_v1_0_21;smartconnect_v1_0;xilinx_vip,../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/0127/hdl/verilog;../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/86fe/hdl;../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/b508/src;../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/ec67/hdl;../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/f0b6/hdl/verilog;/tools/Xilinx/Vivado/2024.2/data/xilinx_vip/include,,,,,

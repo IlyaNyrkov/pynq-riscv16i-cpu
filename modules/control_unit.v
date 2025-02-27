@@ -7,7 +7,7 @@ module control_unit (
     output reg ResultSrc,
     output reg MemWrite,
     output reg [1:0] ALUControl,
-    output reg ALUSrc,
+    output reg [1:0] ALUSrc,
     output reg ImmSrc,
     output reg RegWrite 
 );
@@ -21,7 +21,7 @@ begin
             ResultSrc = 0;
             MemWrite = 0;
             ALUControl = 2'b00;
-            ALUSrc = 0;
+            ALUSrc = 2'b00;
             ImmSrc =  0;
             RegWrite = 1;
         end
@@ -31,7 +31,7 @@ begin
             ResultSrc = 0;
             MemWrite = 0;
             ALUControl = 2'b00;
-            ALUSrc = 1;
+            ALUSrc = 2'b01;
             ImmSrc =  0;
             RegWrite = 1;
         end
@@ -41,29 +41,27 @@ begin
             ResultSrc = 0;
             MemWrite = 0;
             ALUControl = 2'b01;
-            ALUSrc = 1;
+            ALUSrc = 2'b01;
             ImmSrc =  0;
             RegWrite = 1;
         end
     3'b011: // BEQ if (rA == rB): pc = next_pc + signed_imm
         begin
+            PCSrc = (Zero == 1);
             ResultSrc = 0;
             MemWrite = 0;
             ALUControl = 2'b01;
-            ALUSrc = 1;
+            ALUSrc = 2'b10;
             ImmSrc =  0;
             RegWrite = 0;
-
-            // how to get result  of alu  and then  compare  ?
-            PCSrc = (Zero == 1);
         end
     3'b100:
-        begin  // JALR rA = current_pc, next_pc = rB
-            PCSrc = 1;
-            ResultSrc = 1;
+        begin  // SUB: Ra = Rb - RC
+            PCSrc = 0;
+            ResultSrc = 0;
             MemWrite = 0;
             ALUControl = 2'b00;
-            ALUSrc = 0;
+            ALUSrc = 2'b01;
             ImmSrc =  0;
             RegWrite = 1;
         end
@@ -73,7 +71,7 @@ begin
             ResultSrc = 0;
             MemWrite = 0;
             ALUControl = 2'b10;
-            ALUSrc = 1;
+            ALUSrc = 2'b01;
             ImmSrc =  1;
             RegWrite = 1;
         end
@@ -83,7 +81,7 @@ begin
             ResultSrc = 0;
             MemWrite = 1;
             ALUControl = 2'b00;
-            ALUSrc = 1;
+            ALUSrc = 2'b01;
             ImmSrc = 0;
             RegWrite = 0;
         end
@@ -93,7 +91,7 @@ begin
             ResultSrc = 1;
             MemWrite = 0;
             ALUControl = 2'b00;
-            ALUSrc = 1;
+            ALUSrc = 2'b01;
             ImmSrc = 0;
             RegWrite = 1;
         end
@@ -103,7 +101,7 @@ begin
             ResultSrc = 0;
             MemWrite = 0;
             ALUControl = 2'b00;
-            ALUSrc = 0;
+            ALUSrc = 2'b00;
             ImmSrc = 0;
             RegWrite = 0;
         end

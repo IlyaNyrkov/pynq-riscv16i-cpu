@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Tue Feb 25 21:10:13 2025
+# Process ID         : 2784429
+# Current directory  : /home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/pynq_riscv_project/pynq_riscv_project.runs/pynq_system_riscv_processor_axi_0_11_synth_1
+# Command line       : vivado -log pynq_system_riscv_processor_axi_0_11.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source pynq_system_riscv_processor_axi_0_11.tcl
+# Log file           : /home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/pynq_riscv_project/pynq_riscv_project.runs/pynq_system_riscv_processor_axi_0_11_synth_1/pynq_system_riscv_processor_axi_0_11.vds
+# Journal file       : /home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/pynq_riscv_project/pynq_riscv_project.runs/pynq_system_riscv_processor_axi_0_11_synth_1/vivado.jou
+# Running On         : ilya-ThinkPad-X1-Carbon-Gen-10
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency      : 2762.271 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16454 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18601 MB
+# Available Virtual  : 7183 MB
+#-----------------------------------------------------------
+source pynq_system_riscv_processor_axi_0_11.tcl -notrace

@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../bd/pynq_system/ip/pynq_system_rst_ps7_0_50M_1/sim/pynq_system_rst_ps7_0_50M_1.vhd" \
+
+# Do not sort compile order
+nosort

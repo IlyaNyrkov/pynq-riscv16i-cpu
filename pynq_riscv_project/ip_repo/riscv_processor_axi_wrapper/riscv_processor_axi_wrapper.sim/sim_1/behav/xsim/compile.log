@@ -1,0 +1,36 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/ALU_BranchTarget.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_BranchTarget
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/ALU_PCIncrement.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_PCIncrement
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/Extend.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Extend
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/Mux_ALUSourceB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Mux_ALUSourceB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/ProgramCounter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ProgramCounter
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/RegisterFile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RegisterFile
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/control_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module control_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/riscv_processor_fpga.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module control_unit
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'control_unit' [/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/control_unit.v:2]
+INFO: [VRFC 10-311] analyzing module ALU
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'ALU' [/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/ALU.v:5]
+INFO: [VRFC 10-311] analyzing module Extend
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Extend' [/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/Extend.v:6]
+INFO: [VRFC 10-311] analyzing module RegisterFile
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'RegisterFile' [/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/RegisterFile.v:3]
+INFO: [VRFC 10-311] analyzing module ProgramCounter
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'ProgramCounter' [/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/ProgramCounter.v:1]
+INFO: [VRFC 10-311] analyzing module ALU_PCIncrement
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'ALU_PCIncrement' [/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/ALU_PCIncrement.v:1]
+INFO: [VRFC 10-311] analyzing module ALU_BranchTarget
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'ALU_BranchTarget' [/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/ALU_BranchTarget.v:1]
+INFO: [VRFC 10-311] analyzing module Mux_ALUSourceB
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Mux_ALUSourceB' [/home/ilya/git-repos/risk-v-16i-project/modules_fpga_version/Mux_ALUSourceB.v:5]
+INFO: [VRFC 10-311] analyzing module riscv_processor
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/ip_repo/riscv_processor_axi_wrapper/riscv_processor_axi_wrapper.srcs/sim_1/new/riscv_tb3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module riscv_tb

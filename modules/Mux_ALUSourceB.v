@@ -3,13 +3,18 @@
 // Outputs: SrcB (15:0)
 
 module Mux_ALUSourceB (
-    input [15:0] ImmExt,
-    input [15:0] RD2,
-    input ALUSrc,
-    output [15:0] SrcB
+    input wire [15:0] rd2, rd3, ImmExt,
+    input wire [1:0] SrcB_Sel,
+    output reg [15:0] SrcB
 );
 
-    assign SrcB = (ALUSrc) ? ImmExt : RD2;
+always @(*) begin
+    case (SrcB_Sel)
+        2'b00: SrcB = rd2;
+        2'b01: SrcB = ImmExt;
+        2'b10: SrcB = rd3;
+        default: SrcB = 16'b0;
+    endcase
+end
 
 endmodule
-

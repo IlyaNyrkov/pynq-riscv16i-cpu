@@ -1,0 +1,15 @@
+verilog xil_defaultlib --include "/tools/Xilinx/Vivado/2024.2/data/xilinx_vip/include" --include "../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/ec67/hdl" --include "../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/86fe/hdl" --include "../../../../pynq_riscv_project.gen/sources_1/bd/pynq_system/ipshared/3ac0/src" \
+"../../../bd/pynq_system/ip/pynq_system_processing_system7_0_1/sim/pynq_system_processing_system7_0_1.v" \
+"../../../bd/pynq_system/ip/pynq_system_axi_interconnect_0_imp_xbar_1/sim/pynq_system_axi_interconnect_0_imp_xbar_1.v" \
+"../../../bd/pynq_system/ipshared/3ac0/src/axi_interface.v" \
+"../../../bd/pynq_system/ipshared/3ac0/src/axi_interface_slave_lite_v1_0_S00_AXI.v" \
+"../../../bd/pynq_system/ipshared/3ac0/src/riskv_processor_axi_wrapper.v" \
+"../../../bd/pynq_system/ip/pynq_system_riskv_processor_axi_0_0/sim/pynq_system_riskv_processor_axi_0_0.v" \
+"../../../bd/pynq_system/ip/pynq_system_axi_interconnect_0_imp_auto_pc_1/sim/pynq_system_axi_interconnect_0_imp_auto_pc_1.v" \
+"../../../bd/pynq_system/ip/pynq_system_axi_interconnect_0_imp_auto_pc_0/sim/pynq_system_axi_interconnect_0_imp_auto_pc_0.v" \
+"../../../bd/pynq_system/sim/pynq_system.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

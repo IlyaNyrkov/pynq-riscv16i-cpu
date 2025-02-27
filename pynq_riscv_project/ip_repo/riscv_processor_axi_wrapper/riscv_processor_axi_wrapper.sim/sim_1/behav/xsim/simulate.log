@@ -1,0 +1,8 @@
+Time resolution is 1 ps
+Instruction Memory Contents:
+Address 0x000: 0010010000001010
+Address 0x001: 0010100000000000
+Data Memory Contents:
+Address 0x000: 0028
+Address 0x001: xxxx
+$finish called at time : 230 ns : File "/home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/ip_repo/riscv_processor_axi_wrapper/riscv_processor_axi_wrapper.srcs/sim_1/new/riscv_tb3.v" Line 83

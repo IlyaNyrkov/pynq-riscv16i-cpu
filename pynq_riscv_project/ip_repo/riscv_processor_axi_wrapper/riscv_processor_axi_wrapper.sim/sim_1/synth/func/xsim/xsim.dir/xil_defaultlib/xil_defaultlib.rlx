@@ -1,0 +1,5 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:55
+/home/ilya/git-repos/risk-v-16i-project/pynq_riscv_project/ip_repo/riscv_processor_axi_wrapper/riscv_processor_axi_wrapper.sim/sim_1/synth/func/xsim/riscv_processor_axi_wrapper_func_synth.v,1740483347,verilog,,,,ALU;ALU_BranchTarget;ProgramCounter;RegisterFile;axi_full_interface_1kb_v4;axi_full_interface_1kb_v4_slave_full_v1_0_S00_AXI;glbl;riscv_processor;riscv_processor_axi_wrapper,,,,,,,,
