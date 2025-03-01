@@ -1,5 +1,11 @@
 # risk-v 16i project
 
+* modules - module diagrams
+* pynq_riscv_project - vivado project
+* pynq_riscv_project/ip_repo/riscv_axi_wrapper_ip_package - axi + riscv module
+
+## Additional instructions
+
 ```
 cd modules
 ```
@@ -19,22 +25,18 @@ vvp control_unit_tb
 ### Fibonacci
 
 ```asm
-    LUI   x1, 5        # Load n = 5 (example input)
-    LUI   x2, 1        # x2 = 1 (Fib(0) = 1)
-    LUI   x3, 1        # x3 = 1 (Fib(1) = 1)
-    ADDI  x4, x1, -2   # x4 = x1 - 2 (counter for loop)
-
-loop:
-    ADD   x5, x2, x3   # x5 = x2 + x3 (Fib(n) = Fib(n-1) + Fib(n-2))
-    SW    x5, 1(x1)    # Store Fibonacci result at Mem[1]
-    ADDI  x1, x1, -1   # x1 = x1 - 1 (decrement counter)
-    BEQ   x1, x4, end  # If x1 == x4 (n reached), exit
-    ADD   x2, x3, x0   # x2 = x3
-    ADD   x3, x5, x0   # x3 = x5
-    JALR  x0, loop     # Jump back to loop
-
-end:
-    JALR  x0, x0       # End execution (loop to self)
+ADDI R5 R0 0
+ADDI R4 R0 10
+ADDI R1 R0 0
+ADDI R2 R0 1
+ADD R3 R1 R2
+ADDI R1 R2 0
+ADDI R2 R3 0
+SW R3 R5 0
+ADDI R5 R5 4
+SUBI R4 R4 1
+BEQ R4 R0 4
+BEQ R0 R0 -32 
 ```
 
 ## Location of  a bitsteam
