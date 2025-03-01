@@ -27,13 +27,13 @@ module tb_ALU;
         SrcA = 16'h0002; SrcB = 16'h0001; ALUControl = 2'b01;
         #10;
         // Test NAND
-        SrcA = 16'hFFFF; SrcB = 16'h0000; ALUControl = 2'b10;
+        SrcA = 16'hFFFF; SrcB = 16'h0000; ALUControl = 2'b11;
         #10;
         // Test Zero flag
         SrcA = 16'h0000; SrcB = 16'h0000; ALUControl = 2'b00;
         #10;
         // Test SHIFT
-        SrcA = 16'h0003; SrcB = 16'h0000; ALUControl = 2'b11;
+        SrcA = 16'h0003; SrcB = 16'h0003; ALUControl = 2'b10;
         #10;
         $finish;
     end
