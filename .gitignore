@@ -1,2 +1,4 @@
 modules/a.out
 modules/TestBench/a.out
+.vscode/
+.idea/
